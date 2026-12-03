@@ -4,8 +4,8 @@ include(joinpath(pkgdir(BeamROM), "nastran", "workflow.jl"))
 # Technion Pazy wing modal (SOL 103) analysis with NASTRAN, with the tip rod rigid (the tip section of the wing is rigid, as the beam model of the stiffness matrices) and flexible (the rod of the model, which bends). The .bdf of both are generated, and, if the results of one are not there yet, the others are still processed, so that all the .bdf to run (e.g. on a Windows VM) are listed together; run again after copying the .op2 back (S0_modal_rigidtip.op2 and S0_modal_flextip.op2). The eigenvalues of the first modes of the wing with the rigid tip clamped at the root are compared with those of a cantilever beam with the properties of the spar and the tip mass (tip rod and concentrated masses), and those of the two tips with each other. The frequencies of each are saved as S0_modal_frequencies_<rigidtip or flextip>.csv (mode number, eigenvalue [(rad/s)²], frequency [Hz]), to be copied to AeroBeams (test/referenceData/Pazy), which compares those of the flexible tip with the beam model with the rod modeled as a beam (PazyWingBeamRodModal.jl), and the mode shapes as S0_modal_shapes_<rigidtip or flextip>_<wing or rod>.csv (translations of the sections of the spar and of the rod, see extractModeShapes.py), which it uses to pair the modes by their shapes (modal assurance criterion)
 
 # Number of modes requested in the modal analysis (at least the number of modes to compare)
-nd = 15
-nModes = 15
+nd = 30
+nModes = 30
 
 # Eigenvalues [(rad/s)²] of the Nastran modal analysis with the rigid and the flexible tip rod, and beam length
 tips = (:rigid, :flexible)

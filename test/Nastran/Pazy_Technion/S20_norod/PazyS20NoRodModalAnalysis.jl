@@ -10,8 +10,8 @@ versions = ["LE", "TE", "Baseline"]
 sweep = 20
 
 # Number of modes requested in the modal analysis (at least the number of modes to compare)
-nd = 15
-nModes = 15
+nd = 30
+nModes = 30
 nd >= nModes || error("nd = $nd must be at least $nModes")
 
 # Eigenvalues [(rad/s)²] of the Nastran modal analysis, for each version
