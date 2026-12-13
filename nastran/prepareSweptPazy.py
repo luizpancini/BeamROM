@@ -22,7 +22,7 @@ from tieStringerRoll import tie_stringer_roll
 
 PAZY_DIR = NASTRAN_DIR / "Pazy_Technion"
 HEADER_START = "$ Bulk data of "  # first line of the decks that this script writes (the own deck of a Baseline has no header)
-VERSIONS = ("LE", "TE", "Baseline")
+VERSIONS = ("LE", "TE", "Baseline", "LE_fixedWeight")
 NYLON_MID = 1
 RIGID_MID = 100005  # rigid nylon of --tip rigid in generatePazy.py (which an earlier version of this script set here)
 BREAKING_BEAM_PID = 24

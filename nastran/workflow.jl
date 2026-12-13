@@ -266,10 +266,10 @@ function nastran_pazy_modal_shapes(; tip::Symbol=:flexible, nmodes::Integer=15)
 end
 
 # ------------------------------------------------------------------------------------------------------------
-# Swept Technion Pazy wings (S10 and S20, with 10 and 20 degrees of sweep; versions LE, TE and Baseline). The sweep angle is never assumed: every function takes it, as its first argument
+# Swept Technion Pazy wings (S10 and S20, with 10 and 20 degrees of sweep; versions LE, TE, Baseline and LE_fixedWeight, the LE without the breaking beam and the FPS weights (and, in S20, the calibration mass), with the fixed adapter at the tip of the rod: 12.2 g in S10 and 25 g in S20). The sweep angle is never assumed: every function takes it, as its first argument
 # ------------------------------------------------------------------------------------------------------------
 
-const PAZY_SWEPT_VERSIONS = ("LE", "TE", "Baseline")
+const PAZY_SWEPT_VERSIONS = ("LE", "TE", "Baseline", "LE_fixedWeight")
 
 """
     pazy_swept_label(sweep) -> String
