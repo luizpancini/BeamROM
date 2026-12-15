@@ -7822,7 +7822,7 @@ $ Femap Element 202 : ADXRS290/25
 CONM2        202  101422       0   1.7-4      0.      0.    .005        +       
 +          1.5-8      0.   1.5-8      0.      0.   1.5-8
 $ Femap Element 204 : Fixed_adapter
-CONM2        204    1051       0    .025      0.      0.      0.                
+CONM2        204    1051       0    .020     .01      0.      0.                
 $ Femap Element 206 : printed_TE
 CONM2        206  200358       0  4.13-5   .0025      0.      0.                
 $ Femap Element 207 : printed_TE

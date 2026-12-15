@@ -30949,8 +30949,8 @@ CONM2*               202          101422                          .00017
 *             .000000015                      .000000015
 *                             .000000015
 $ Femap Element 204 : Fixed_adapter
-CONM2*               204            1051                            .025
-*
+CONM2*               204            1051                             .02
+*                    .01
 $ Femap Element 206 : printed_TE
 CONM2*               206          200358                        .0000413
 *                  .0025
