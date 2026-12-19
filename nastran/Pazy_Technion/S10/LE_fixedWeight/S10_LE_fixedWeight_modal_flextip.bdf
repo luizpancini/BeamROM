@@ -14,7 +14,7 @@ SUBCASE 1
     SPC = 1
 BEGIN BULK
 $PARAMS
-$ Bulk data of S10_LE.nas prepared by prepareSweptPazy.py (aerodynamic and flutter data, eigenvalue methods and constraints removed)
+$ Bulk data of S10_LE_fixedWeight.nas prepared by prepareSweptPazy.py (aerodynamic and flutter data, eigenvalue methods and constraints removed)
 PARAM    AUTOSPC     YES
 PARAM     GRDPNT       0
 PARAM*              POST              -1
@@ -30938,8 +30938,8 @@ $ Femap Element 204 : calib_CONM
 CONM2*               204          106370                            .005
 *
 $ Femap Element 205 : Fixed_adapter
-CONM2*               205            1053                           .0122
-*                -.00089
+CONM2*               205            1053                             .01
+*                 .00111
 $ Femap Element 206 : printed_TE
 CONM2*               206          200358                        .0000387
 *                  .0025

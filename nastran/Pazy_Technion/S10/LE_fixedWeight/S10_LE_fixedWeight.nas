@@ -7884,7 +7884,7 @@ CONM2        202  101422       0   1.5-4      0.      0.    .005        +
 $ Femap Element 204 : calib_CONM
 CONM2        204  106370       0    .005      0.      0.      0.                
 $ Femap Element 205 : Fixed_adapter
-CONM2        205    1053       0   .0122  -8.9-4      0.      0.                
+CONM2        205    1053       0   .0100  1.11-3      0.      0.                
 $ Femap Element 206 : printed_TE
 CONM2        206  200358       0  3.87-5   .0025      0.      0.                
 $ Femap Element 207 : printed_TE

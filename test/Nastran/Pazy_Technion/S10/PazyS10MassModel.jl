@@ -1,7 +1,7 @@
 using BeamROM, LinearAlgebra, Printf, PrettyTables
 include(joinpath(pkgdir(BeamROM), "nastran", "workflow.jl"))
 
-# Equivalent beam inertia model of the Technion Pazy wing with 10 degrees of sweep (S10) Nastran FEM, condensed to a reference axis. The model has four versions, with the tip weights at the leading edge (LE) or at the trailing edge (TE), the LE_fixedWeight (the LE with the fixed adapter of 12.2 g, without the breaking beam and the FPS weights), and the Baseline, with the tip rod and the calibration mass
+# Equivalent beam inertia model of the Technion Pazy wing with 10 degrees of sweep (S10) Nastran FEM, condensed to a reference axis. The model has four versions, with the tip weights at the leading edge (LE) or at the trailing edge (TE), the LE_fixedWeight (the LE with the fixed weights of 10 g, without the breaking beam and the FPS weights), and the Baseline, with the tip rod and the calibration mass
 
 # Versions of the model ("LE", "TE", "LE_fixedWeight" and/or "Baseline")
 versions = ["LE", "TE", "Baseline", "LE_fixedWeight"]
